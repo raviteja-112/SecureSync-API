@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Email</title>
+    <style>
+        /* Tailwind CSS styles inline for email compatibility */
+        .bg-gray-100 { background-color: #f7fafc; }
+        .bg-white { background-color: #ffffff; }
+        .text-gray-800 { color: #2d3748; }
+        .text-center { text-align: center; }
+        .p-6 { padding: 1.5rem; }
+        .rounded-lg { border-radius: 0.5rem; }
+        .shadow-lg { box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); }
+        .font-bold { font-weight: 700; }
+        .mb-4 { margin-bottom: 1rem; }
+        .text-lg { font-size: 1.125rem; }
+    </style>
+</head>
+<body class="bg-gray-100">
+    <div class="bg-white rounded-lg shadow-lg p-6 max-w-md mx-auto mt-10">
+        <h1 class="text-gray-800 text-center text-lg font-bold mb-4">Welcome! <span th:text="${name}">User</span></h1>
+        <p class="text-gray-800 text-center">This is an <b>HTML</b> email.</p>
+    </div>
+</body>
+</html>
